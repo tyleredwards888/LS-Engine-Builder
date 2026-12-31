@@ -6,9 +6,9 @@ Build an LS V8 from the bare block, run it on the dyno and look after your own w
 
 1. Put it anywhere you like and double-click it.
 2. If Windows says it protected your PC, choose **More info**, then **Run anyway**. The program isn't signed.
-3. The first start fetches the game, about 45 MB. The menu tunes come in while you play.
+3. The first start fetches the game, about 48 MB. The menu tunes come in while you play.
 
-It needs Windows 10 or 11 with Microsoft Edge or Google Chrome. When there is a newer version, it is fetched while you play and the main menu shows **Update**. After the first start it also runs without a connection.
+It needs Windows 10 or 11 with Microsoft Edge or Google Chrome. It opens on a launcher that looks for a newer version, fetches only what has changed and lists what's new. Then press **Play**. A version that comes out while you play shows as **Update** on the main menu. After the first start it also runs without a connection.
 
 To remove it, delete the program and the folder `LS Engine Builder` in `%LocalAppData%`. Your saves are in that folder too.
 
